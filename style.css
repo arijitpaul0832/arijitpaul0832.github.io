@@ -3,10 +3,9 @@ body {
   font-family: Georgia, "Times New Roman", serif;
   font-size: 17px;
   line-height: 1.5;
-  line-height: 1.5;
   color: #222222;
   background-color: #d9e0f8;
-  max-width: 1200px;
+  max-width: 1000px;
   margin: 0 auto;
   padding: 20px;
 }
@@ -36,7 +35,6 @@ nav a {
 
 nav a:hover {
   color: #1a56db;
-  text-decoration: bold;
 }
 
 nav a.current {
@@ -94,6 +92,14 @@ p {
   border-radius: 6px;
 }
 
+.profile-photo figcaption {
+  font-size: 0.85rem;
+  font-style: italic;
+  color: #555555;
+  margin-top: 6px;
+  text-align: center;
+}
+
 /* Embedded CV viewer */
 .pdf-viewer {
   width: 100%;
@@ -112,11 +118,16 @@ table {
 th, td {
   text-align: left;
   padding: 10px 12px;
-  border-bottom: 1px solid #dddddd;
+  border-bottom: 1px solid #bac8f2;
 }
 
-tbody tr:nth-child(even) {
-  background-color: #a6bbff;
+tbody tr:nth-child(odd) {
+  background-color: #c8d4f8;
+}
+
+
+.table-wrap {
+  overflow-x: auto;
 }
 
 /* Collapsible abstracts */
@@ -127,15 +138,51 @@ details {
 summary {
   cursor: pointer;
   color: #1a56db;
+  font-weight: 600;
 }
 
+summary:hover {
+  text-decoration: underline;
+}
+
+/* Applies ONLY while the toggle is expanded */
+details[open] {
+  margin-bottom: 24px;
+}
+
+/* Separates multiple seminars cleanly */
+.seminar {
+  margin-bottom: 28px;
+}
 /* Keep images from overflowing small screens */
 img {
   max-width: 100%;
   height: auto;
 }
 
+/* Seminar reference lists */
+.references {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 8px;
+}
 
+.references li {
+  margin-bottom: 8px;
+}
+
+footer {
+  clear: both;
+  margin-top: 48px;
+  padding-top: 12px;
+  border-top: 2px solid #a6bbff;
+  font-size: 0.9rem;
+  color: #555555;
+}
+
+footer p {
+  text-align: center;
+}
 
 
 
