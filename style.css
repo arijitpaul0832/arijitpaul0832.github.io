@@ -89,14 +89,17 @@ p {
   float: right;
   width: 400px;
   margin: 5px 0 15px 25px;
+}
+.profile-photo img {
   border-radius: 6px;
+  box-shadow: 0 8px 20px rgba(26, 40, 90, 0.22);
 }
 
 .profile-photo figcaption {
   font-size: 0.85rem;
   font-style: italic;
   color: #555555;
-  margin-top: 6px;
+  margin-top: 10px;
   text-align: center;
 }
 
